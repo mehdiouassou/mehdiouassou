@@ -34,7 +34,7 @@ I specialize in **Enterprise Software** and **.NET**. I have professional experi
 I am focused on building stable, commercially viable systems using the Microsoft Stack.
 
 *   **Current Stack:** .NET 8, MAUI, ASP.NET, Blazor, SQL Server, Docker.
-*   **Status:** Open for Internship (150h).
+*   **Status:** Working.
 
 ---
 
