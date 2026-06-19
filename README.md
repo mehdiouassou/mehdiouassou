@@ -63,9 +63,10 @@ I am focused on building stable, commercially viable systems using the Microsoft
 ### ⏳ Experience & Projects
 
 #### 💼 **2026 - Present: .NET Developer — Intern & Freelance Collaborator**
-> *AppCommesse — commercial production-tracking suite built for Kiklosoft.*
+> *AppCommesse — commercial production-tracking suite built for Kiklosoft, on top of an existing legacy system (Gantt planning core + RaccoltaTempi V2).*
 *   Built a **.NET MAUI** mobile client for shop-floor work-order time tracking.
 *   Delivered a **Blazor** admin dashboard and a licensed **cloud API** (signed RSA tokens, device enrollment).
+*   Integrated the legacy gestionale via an **out-of-process bridge (JSON IPC)** — the .NET 8 API reuses the original VB.NET business logic instead of rewriting it.
 *   End-to-end ownership: architecture, performance, and deployment.
 *   Engaged as an intern (*tirocinio*), continuing as an independent freelance collaborator (*prestazione occasionale*).
 
