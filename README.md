@@ -75,8 +75,8 @@ I am focused on building stable, commercially viable systems using the Microsoft
 *   Integrating **LLM APIs** (DeepSeek/OpenAI) for automated data processing.
 *   Focus on Clean Architecture.
 
-#### 💼 **2023: Junior .NET Developer (Kiklosoft)**
-> *CRM & Enterprise Solutions.*
+#### 💼 **2023: .NET Developer — Freelance Collaborator (Kiklosoft)**
+> *CRM & Enterprise Solutions — 3-month freelance engagement (prestazione occasionale).*
 *   Worked on **Vtenext** (CRM) customization and integration.
 *   Maintained **Xamarin** mobile applications and .NET backend logic.
 *   Handled SQL Server database management and legacy PHP integration.
