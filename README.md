@@ -1,9 +1,9 @@
 <div align="center">
   <h1>Hi, I'm Mehdi Ouassou</h1>
   <h3>Software Engineer • .NET Developer</h3>
-  
+
   <p>
-    <b>Verona, Italy</b> • 
+    <b>Verona, Italy</b> •
     <a href="https://linkedin.com/in/mehdiouassou"><b>LinkedIn</b></a>
   </p>
 
@@ -12,7 +12,14 @@
     <img src="https://img.shields.io/badge/Italian-Native-008C45?style=flat&logo=italy" alt="Italian Native" />
     <img src="https://img.shields.io/badge/English-Native_Fluency-00247D?style=flat&logo=usa" alt="English Fluent" />
   </p>
-  
+
+  <p>
+    <!-- Achievement -->
+    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-40788">
+      <img src="https://img.shields.io/badge/CVE--2026--40788-CVSS_7.1_HIGH-red?style=flat&logo=hackthebox" alt="CVE-2026-40788" />
+    </a>
+  </p>
+
   <p>
     <a href="mailto:contact@mehdiouassou.it">
       <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail" />
@@ -29,12 +36,12 @@
 
 I am a **Computer Science Student** at UniVR and a **.NET Developer**.
 
-I specialize in **Enterprise Software** and **.NET**. I have professional experience working on production code for PMI, handling the **C# ecosystem**, **SQL**
+I specialize in **Enterprise Software** and **.NET**. I have professional experience working on production code for PMI, handling the **C# ecosystem**, **SQL**, and shipping commercial software end-to-end.
 
 I am focused on building stable, commercially viable systems using the Microsoft Stack.
 
 *   **Current Stack:** .NET 8, MAUI, ASP.NET, Blazor, SQL Server, Docker.
-*   **Status:** Working.
+*   **Status:** .NET Developer — internship & freelance collaboration with Kiklosoft.
 
 ---
 
@@ -54,6 +61,13 @@ I am focused on building stable, commercially viable systems using the Microsoft
 ---
 
 ### ⏳ Experience & Projects
+
+#### 💼 **2026 - Present: .NET Developer — Intern & Freelance Collaborator**
+> *AppCommesse — commercial production-tracking suite built for Kiklosoft.*
+*   Built a **.NET MAUI** mobile client for shop-floor work-order time tracking.
+*   Delivered a **Blazor** admin dashboard and a licensed **cloud API** (signed RSA tokens, device enrollment).
+*   End-to-end ownership: architecture, performance, and deployment.
+*   Engaged as an intern (*tirocinio*), continuing as an independent freelance collaborator (*prestazione occasionale*).
 
 #### 💼 **2024 - Present: Student and Hobbyist Software Engineer (.NET/AI)**
 > *Full-Stack Development.*
@@ -79,6 +93,13 @@ I am focused on building stable, commercially viable systems using the Microsoft
 
 ---
 
+### 🔐 Security Research
+
+*   **[CVE-2026-40788](https://nvd.nist.gov/vuln/detail/CVE-2026-40788)** (CVSS **7.1 HIGH**) — Discovered and responsibly disclosed a **Broken Access Control** vulnerability (Missing Authorization, CWE-862) in the *ChatBot by QuantumCloud* WordPress plugin (≤ 7.9.7). Coordinated through Patchstack and published in the National Vulnerability Database.
+*   **CyberChallenge.IT:** Top 20 Finalist (Verona) — binary analysis & network defense.
+
+---
+
 ### 🏆 Certifications
 *   **Cisco Certified Network Associate (CCNA)** - *Routing & Switching*
 *   **Cisco IT Essentials** - *Hardware & Infrastructure*
@@ -86,5 +107,5 @@ I am focused on building stable, commercially viable systems using the Microsoft
 ---
 
 <div align="center">
-  <p>© 2025 Mehdi Ouassou</p>
+  <p>© 2026 Mehdi Ouassou</p>
 </div>
