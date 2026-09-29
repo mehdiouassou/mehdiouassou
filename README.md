@@ -1,22 +1,20 @@
 <div align="center">
   <h1>Hi, I'm Mehdi Ouassou</h1>
-  <h3>Software Engineer • .NET Developer</h3>
+  <h3>.NET Developer</h3>
 
   <p>
-    <b>Verona, Italy</b> •
+    <b>Verona, Italy</b> |
     <a href="https://linkedin.com/in/mehdiouassou"><b>LinkedIn</b></a>
   </p>
 
   <p>
-    <!-- Languages -->
-    <img src="https://img.shields.io/badge/Italian-Native-008C45?style=flat&logo=italy" alt="Italian Native" />
-    <img src="https://img.shields.io/badge/English-Native_Fluency-00247D?style=flat&logo=usa" alt="English Fluent" />
+    <img src="https://img.shields.io/badge/Italian-Native-008C45?style=flat" alt="Italian Native" />
+    <img src="https://img.shields.io/badge/English-C1-00247D?style=flat" alt="English C1" />
   </p>
 
   <p>
-    <!-- Achievement -->
-    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-40788">
-      <img src="https://img.shields.io/badge/CVE--2026--40788-CVSS_7.1_HIGH-red?style=flat&logo=hackthebox" alt="CVE-2026-40788" />
+    <a href="https://www.cve.org/CVERecord?id=CVE-2026-40788">
+      <img src="https://img.shields.io/badge/CVE--2026--40788-CVSS_7.1_HIGH-red?style=flat" alt="CVE-2026-40788" />
     </a>
   </p>
 
@@ -32,81 +30,55 @@
 
 ---
 
-### 👨‍💻 About Me
+### About me
 
-I am a **Computer Science Student** at UniVR and a **.NET Developer**.
-
-I specialize in **Enterprise Software** and **.NET**. I have professional experience working on production code for PMI, handling the **C# ecosystem**, **SQL**, and shipping commercial software end-to-end.
-
-I am focused on building stable, commercially viable systems using the Microsoft Stack.
-
-*   **Current Stack:** .NET 8, MAUI, ASP.NET, Blazor, SQL Server, Docker.
-*   **Status:** .NET Developer — internship & freelance collaboration with Kiklosoft.
+.NET developer from Verona, studying Computer Science at the University of Verona. I work mostly with C#, ASP.NET Core, .NET MAUI and SQL Server.
 
 ---
 
-### 🛠 Technical Skills
+### Skills
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,html,css,mysql,docker,azure,git,vscode,unity&theme=dark&perline=12" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,php,js,docker,git&theme=dark" />
 </div>
 
-| Domain | Proficiency |
+| | |
 | :--- | :--- |
-| **Backend & Core** | **C# (.NET 8/9)**, **Java**, MAUI, Entity Framework, LINQ |
-| **Frontend & Web** | **Blazor**, ASP.NET Core, HTML5/CSS3, JavaScript |
-| **Data & Cloud** | **SQL Server**, MySQL, Docker, Azure Fundamentals |
-| **Tools** | Git, Visual Studio, Dapper, Swagger, Postman, Linux (Basics) |
+| **.NET** | C#, .NET 8/9, ASP.NET Core, .NET MAUI, Xamarin, Entity Framework Core |
+| **Database** | SQL Server |
+| **Other** | VB.NET, PHP, JavaScript, Docker, Git |
 
 ---
 
-### ⏳ Experience & Projects
+### Experience
 
-#### 💼 **2026 - Present: .NET Developer — Intern & Freelance Collaborator**
-> *AppCommesse — commercial production-tracking suite built for Kiklosoft, on top of an existing legacy system (Gantt planning core + RaccoltaTempi V2).*
-*   Built a **.NET MAUI** mobile client for shop-floor work-order time tracking.
-*   Delivered a **Blazor** admin dashboard and a licensed **cloud API** (signed RSA tokens, device enrollment).
-*   Integrated the legacy gestionale via an **out-of-process bridge (JSON IPC)** — the .NET 8 API reuses the original VB.NET business logic instead of rewriting it.
-*   End-to-end ownership: architecture, performance, and deployment.
-*   Engaged as an intern (*tirocinio*), continuing as an independent freelance collaborator (*prestazione occasionale*).
+#### .NET Developer at Kiklosoft, Verona (internship, 03/2026 - 06/2026)
+A mobile app to record work times in a workshop, meant to replace an old VB.NET desktop program. The project reached a demo at a client.
+*   Android app in .NET MAUI to log time on work orders, with barcode scanning through the camera
+*   REST API in ASP.NET Core (.NET 8) with JWT authentication
+*   The API reuses the existing VB.NET (.NET Framework) business logic through a separate process, instead of rewriting it
+*   Cloud version for multiple customers and a local version, with RSA-signed licenses, device enrollment and a web admin panel
 
-#### 💼 **2024 - Present: Student and Hobbyist Software Engineer (.NET/AI)**
-> *Full-Stack Development.*
-*   Building a modular **ERP solution** using .NET 8 and Blazor.
-*   Integrating **LLM APIs** (DeepSeek/OpenAI) for automated data processing.
-*   Focus on Clean Architecture.
+#### .NET Developer at Kiklosoft, Verona (freelance, 08/2023 - 10/2023)
+*   Customization and integration of the vtenext CRM (PHP)
+*   Development and debugging of a Xamarin mobile app and its .NET backend
+*   SQL Server database management
 
-#### 💼 **2023: .NET Developer — Freelance Collaborator (Kiklosoft)**
-> *CRM & Enterprise Solutions — 3-month freelance engagement (prestazione occasionale).*
-*   Worked on **Vtenext** (CRM) customization and integration.
-*   Maintained **Xamarin** mobile applications and .NET backend logic.
-*   Handled SQL Server database management and legacy PHP integration.
-
-#### 🎓 **2022: Educational & Legacy Systems**
-*   **CyberChallenge.IT:** Top 20 Finalist (Verona). Trained in secure coding and binary analysis.
-*   **Poldo (Marconi Institute):** **Core Contributor** for the school's food ordering system. Refactored legacy PHP code and fixed SQL Injection vulnerabilities.
-*   **Forum Marconi:** Built a custom forum engine (PHP/MySQL) without frameworks to understand raw Session/HTTP handling.
-
-#### 🛠️ **2020 - 2022: Automation & Simulation**
-*   **C# Simulation Engine (Unity):** Developed a project focused on Data Serialization (JSON/XML) and State Management logic.
-*   **Java Game Engine (LibGDX):** Implemented a complete Snake game to demonstrate **Object-Oriented Programming (OOP)** and Game Loop architecture without high-level engines.
-*   **Visual Automation:** Created high-performance overlays using **WinAPI** and Vector Mathematics. (11,000+ Downloads).
+#### .NET Developer at Kiklosoft, Verona (school internship, 06/2022 - 07/2022)
+*   Xamarin work on the first prototype of a time-tracking mobile app
+*   First work with SQL Server
 
 ---
 
-### 🔐 Security Research
+### Security
 
-*   **[CVE-2026-40788](https://nvd.nist.gov/vuln/detail/CVE-2026-40788)** (CVSS **7.1 HIGH**) — Discovered and responsibly disclosed a **Broken Access Control** vulnerability (Missing Authorization, CWE-862) in the *ChatBot by QuantumCloud* WordPress plugin (≤ 7.9.7). Coordinated through Patchstack and published in the National Vulnerability Database.
-*   **CyberChallenge.IT:** Top 20 Finalist (Verona) — binary analysis & network defense.
-
----
-
-### 🏆 Certifications
-*   **Cisco Certified Network Associate (CCNA)** - *Routing & Switching*
-*   **Cisco IT Essentials** - *Hardware & Infrastructure*
+*   **[CVE-2026-40788](https://www.cve.org/CVERecord?id=CVE-2026-40788)** (CVSS 7.1 High): found and reported a missing authorization issue (CWE-862) in the ChatBot WordPress plugin by QuantumCloud, 5,000+ active installs, versions up to 7.9.7. Reported through Patchstack.
+*   Selected for the CyberChallenge.IT training program at the University of Verona (2022)
 
 ---
 
-<div align="center">
-  <p>© 2026 Mehdi Ouassou</p>
-</div>
+### Education and certifications
+
+*   BSc in Computer Science, University of Verona (in progress)
+*   Diploma in Computer Science (perito informatico), ITI G. Marconi, Verona, 80/100 (2023)
+*   Cisco Networking Academy: CCNA Introduction to Networks, IT Essentials
