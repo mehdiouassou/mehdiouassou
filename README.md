@@ -1,30 +1,18 @@
 <div align="center">
-  <h1>Hi, I'm Mehdi Ouassou</h1>
+  <h1>Mehdi Ouassou</h1>
   <h3>.NET Developer</h3>
 
   <p>
-    <b>Verona, Italy</b> |
-    <a href="https://linkedin.com/in/mehdiouassou"><b>LinkedIn</b></a>
+    Verona, Italy |
+    <a href="mailto:contact@mehdiouassou.it">contact@mehdiouassou.it</a> |
+    <a href="https://mehdiouassou.it">mehdiouassou.it</a> |
+    <a href="https://linkedin.com/in/mehdiouassou">LinkedIn</a>
   </p>
 
   <p>
     <img src="https://img.shields.io/badge/Italian-Native-008C45?style=flat" alt="Italian Native" />
     <img src="https://img.shields.io/badge/English-C1-00247D?style=flat" alt="English C1" />
-  </p>
-
-  <p>
-    <a href="https://www.cve.org/CVERecord?id=CVE-2026-40788">
-      <img src="https://img.shields.io/badge/CVE--2026--40788-CVSS_7.1_HIGH-red?style=flat" alt="CVE-2026-40788" />
-    </a>
-  </p>
-
-  <p>
-    <a href="mailto:contact@mehdiouassou.it">
-      <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail" />
-    </a>
-    <a href="https://mehdiouassou.it">
-      <img src="https://img.shields.io/badge/Portfolio-mehdiouassou.it-blue?style=for-the-badge&logo=vercel" />
-    </a>
+    <a href="https://www.cve.org/CVERecord?id=CVE-2026-40788"><img src="https://img.shields.io/badge/CVE--2026--40788-CVSS_7.1_HIGH-red?style=flat" alt="CVE-2026-40788" /></a>
   </p>
 </div>
 
@@ -38,15 +26,11 @@
 
 ### Skills
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,php,js,docker,git&theme=dark" />
-</div>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,php,js,docker,git&theme=dark" height="40" />
 
-| | |
-| :--- | :--- |
-| **.NET** | C#, .NET 8/9, ASP.NET Core, .NET MAUI, Xamarin, Entity Framework Core |
-| **Database** | SQL Server |
-| **Other** | VB.NET, PHP, JavaScript, Docker, Git |
+**.NET:** C#, .NET 8/9, ASP.NET Core, .NET MAUI, Xamarin, Entity Framework Core<br>
+**Database:** SQL Server<br>
+**Other:** VB.NET, PHP, JavaScript, Docker, Git
 
 ---
 
