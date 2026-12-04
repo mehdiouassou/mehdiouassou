@@ -1,6 +1,7 @@
 <div align="center">
   <h1>Mehdi Ouassou</h1>
   <h3>.NET Developer</h3>
+  <p>Available for full-time work in Verona, including apprenticeship contracts</p>
 
   <p>
     Verona, Italy |
@@ -26,29 +27,31 @@
 
 ### Skills
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,php,js,docker,git&theme=dark" height="40" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,php,c,docker,git&theme=dark" height="40" />
 
-**.NET:** C#, .NET 8/9, ASP.NET Core, .NET MAUI, Xamarin, Entity Framework Core<br>
+**.NET:** C#, .NET 8, ASP.NET Core, .NET MAUI, Xamarin, Entity Framework Core<br>
 **Database:** SQL Server<br>
-**Other:** VB.NET, PHP, JavaScript, Docker, Git
+**Other:** VB.NET, PHP, JavaScript, HTML, CSS, C, Docker, Git, CI/CD
 
 ---
 
 ### Experience
 
-#### .NET Developer at Kiklosoft, Verona (internship, 03/2026 - 06/2026)
+#### Kiklosoft, Verona (2022 - 2026)
+
+**.NET Developer (internship), 03/2026 - 06/2026**<br>
 A mobile app to record work times in a workshop, meant to replace an old VB.NET desktop program. The project reached a demo at a client.
 *   Android app in .NET MAUI to log time on work orders, with barcode scanning through the camera
 *   REST API in ASP.NET Core (.NET 8) with JWT authentication
 *   The API reuses the existing VB.NET (.NET Framework) business logic through a separate process, instead of rewriting it
 *   Cloud version for multiple customers and a local version, with RSA-signed licenses, device enrollment and a web admin panel
 
-#### .NET Developer at Kiklosoft, Verona (freelance, 08/2023 - 10/2023)
+**.NET Developer (occasional contract), 08/2023 - 10/2023**
 *   Customization and integration of the vtenext CRM (PHP)
 *   Development and debugging of a Xamarin mobile app and its .NET backend
 *   SQL Server database management
 
-#### .NET Developer at Kiklosoft, Verona (school internship, 06/2022 - 07/2022)
+**.NET Developer (school internship), 06/2022 - 07/2022**
 *   Xamarin work on the first prototype of a time-tracking mobile app
 *   First work with SQL Server
 
@@ -63,6 +66,6 @@ A mobile app to record work times in a workshop, meant to replace an old VB.NET 
 
 ### Education and certifications
 
-*   BSc in Computer Science, University of Verona (in progress)
+*   BSc in Computer Science, University of Verona (enrolled)
 *   Diploma in Computer Science (perito informatico), ITI G. Marconi, Verona, 80/100 (2023)
 *   Cisco Networking Academy: CCNA Introduction to Networks, IT Essentials
