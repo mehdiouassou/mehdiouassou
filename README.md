@@ -27,11 +27,11 @@
 
 ### Skills
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,php,c,docker,git&theme=dark" height="40" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet,py,js,html,css,php,c,docker,git&theme=dark" height="40" />
 
 **.NET:** C#, .NET 8, ASP.NET Core, .NET MAUI, Xamarin, Entity Framework Core<br>
 **Database:** SQL Server<br>
-**Other:** VB.NET, PHP, JavaScript, HTML, CSS, C, Docker, Git, CI/CD
+**Other:** VB.NET, PHP, Python, JavaScript, HTML, CSS, C, Docker, Git, CI/CD
 
 ---
 
