@@ -21,23 +21,23 @@
 
 ### About me
 
-.NET developer from Verona, studying Computer Science at the University of Verona. I work mostly with C#, ASP.NET Core, .NET MAUI and SQL Server.
+.NET developer in Verona. I built an Android app in .NET MAUI, with an ASP.NET Core API and SQL Server, from scratch for a Verona company. I work mostly with C#, ASP.NET Core, .NET MAUI and SQL Server.
 
 ---
 
 ### Skills
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,py,js,html,css,php,c,docker,git&theme=dark" height="40" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet,py,js,ts,react,nodejs,html,css,php,c,docker,git&theme=dark" height="40" />
 
-**.NET:** C#, .NET 8, ASP.NET Core, .NET MAUI, Xamarin, Entity Framework Core<br>
+**.NET:** C#, .NET 8, ASP.NET Core (REST API), LINQ, .NET MAUI (MVVM), Xamarin, Entity Framework Core, xUnit<br>
 **Database:** SQL Server<br>
-**Other:** VB.NET, PHP, Python, JavaScript, HTML, CSS, C, Docker, Git, CI/CD
+**Other:** Python, FastAPI, JavaScript, TypeScript, React, Node.js, VB.NET, PHP, HTML, CSS, C, Docker, Git, CI/CD
 
 ---
 
 ### Experience
 
-#### Kiklosoft, Verona (2022 - 2026)
+#### Kiklosoft, Verona
 
 **.NET Developer (internship), 03/2026 - 06/2026**<br>
 A mobile app to record work times in a workshop, meant to replace an old VB.NET desktop program. The project reached a demo at a client.
@@ -57,7 +57,14 @@ A mobile app to record work times in a workshop, meant to replace an old VB.NET 
 
 ---
 
-### Security
+### Projects
+
+*   **[Parkinson movement analysis](https://github.com/mehdiouassou/parkinson-analysis)** (University of Verona lab, 2026): recording and analysing patients' movements with two 3D cameras on NVIDIA Jetson. Python (FastAPI) backend, React and TypeScript UI, YOLOv8-Pose model.
+*   **[ripmon](https://ripmon.app)** (2026): web platform for a group of players, with live games, leaderboard and chat. Node.js server on a Linux VPS with Docker, Caddy and SQLite; apps for Windows, Linux and Android.
+
+---
+
+### Other
 
 *   **[CVE-2026-40788](https://www.cve.org/CVERecord?id=CVE-2026-40788)** (CVSS 7.1 High): found and reported a missing authorization issue (CWE-862) in the ChatBot WordPress plugin by QuantumCloud, 5,000+ active installs, versions up to 7.9.7. Reported through Patchstack.
 *   Selected for the CyberChallenge.IT training program at the University of Verona (2022)
