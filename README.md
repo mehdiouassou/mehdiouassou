@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Mehdi Ouassou</h1>
   <h3>.NET Developer</h3>
-  <p>Available for full-time work in Verona, including apprenticeship contracts</p>
+  <p>Available immediately for full-time work, also apprenticeship contracts, open to relocation</p>
 
   <p>
     Verona, Italy |
@@ -37,16 +37,16 @@
 
 ### Experience
 
-#### Kiklosoft, Verona
+#### Kiklosoft, Verona (three periods: 2022, 2023 and 2026)
 
-**.NET Developer (internship), 03/2026 - 06/2026**<br>
+**.NET Developer, 03/2026 - 06/2026**<br>
 A mobile app to record work times in a workshop, meant to replace an old VB.NET desktop program. The project reached a demo at a client.
 *   Android app in .NET MAUI to log time on work orders, with barcode scanning through the camera
 *   REST API in ASP.NET Core (.NET 8) with JWT authentication
 *   The API reuses the existing VB.NET (.NET Framework) business logic through a separate process, instead of rewriting it
 *   Cloud version for multiple customers and a local version, with RSA-signed licenses, device enrollment and a web admin panel
 
-**.NET Developer (occasional contract), 08/2023 - 10/2023**
+**.NET Developer, 08/2023 - 10/2023**
 *   Customization and integration of the vtenext CRM (PHP)
 *   Development and debugging of a Xamarin mobile app and its .NET backend
 *   SQL Server database management
