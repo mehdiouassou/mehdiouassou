@@ -37,7 +37,7 @@
 
 ### Experience
 
-#### Kiklosoft, Verona (three periods: 2022, 2023 and 2026)
+#### Kiklosoft, Verona
 
 **.NET Developer, 03/2026 - 06/2026**<br>
 A mobile app to record work times in a workshop, meant to replace an old VB.NET desktop program. The project reached a demo at a client.
