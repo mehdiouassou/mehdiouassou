@@ -40,7 +40,7 @@
 #### Kiklosoft, Verona
 
 **.NET Developer, 03/2026 - 06/2026**<br>
-A mobile app to record work times in a workshop, meant to replace an old VB.NET desktop program. The project reached a demo at a client.
+A mobile app built from scratch to record work times in a workshop, meant to replace an old VB.NET desktop program and shown in a demo to a client.
 *   Android app in .NET MAUI to log time on work orders, with barcode scanning through the camera
 *   REST API in ASP.NET Core (.NET 8) with JWT authentication
 *   The API reuses the existing VB.NET (.NET Framework) business logic through a separate process, instead of rewriting it
@@ -60,7 +60,7 @@ A mobile app to record work times in a workshop, meant to replace an old VB.NET 
 ### Projects
 
 *   **[Parkinson movement analysis](https://github.com/mehdiouassou/parkinson-analysis)** (University of Verona lab, 2026): recording and analysing patients' movements with two 3D cameras on NVIDIA Jetson. Python (FastAPI) backend, React and TypeScript UI, YOLOv8-Pose model.
-*   **[ripmon](https://ripmon.app)** (2026): web platform for a group of players, with live games, leaderboard and chat. Node.js server on a Linux VPS with Docker, Caddy and SQLite; apps for Windows, Linux and Android.
+*   **[ripmon](https://ripmon.app)** (2026 - present): web platform in production, with real users: live games, leaderboard and chat. Node.js server on a Linux VPS with Docker, Caddy and SQLite; apps for Windows, Linux and Android.
 
 ---
 
@@ -73,6 +73,6 @@ A mobile app to record work times in a workshop, meant to replace an old VB.NET 
 
 ### Education and certifications
 
-*   BSc in Computer Science, University of Verona (enrolled)
+*   BSc in Computer Science, University of Verona (enrolled since 2023, compatible with a full-time job)
 *   Diploma in Computer Science (perito informatico), ITI G. Marconi, Verona, 80/100 (2023)
 *   Cisco Networking Academy: CCNA Introduction to Networks, IT Essentials
