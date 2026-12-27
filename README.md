@@ -21,7 +21,7 @@
 
 ### About me
 
-.NET developer in Verona. I built an Android app in .NET MAUI, with an ASP.NET Core API and SQL Server, from scratch for a Verona company. I work mostly with C#, ASP.NET Core, .NET MAUI and SQL Server.
+.NET developer. I built an Android app in .NET MAUI, with an ASP.NET Core API and SQL Server, from scratch for a Verona company. I work mostly with C#, ASP.NET Core, .NET MAUI and SQL Server.
 
 ---
 
